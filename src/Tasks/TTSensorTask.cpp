@@ -80,7 +80,7 @@ void TTSensorTask::setup() {
     }
 
     if (barometerDisabled()) {
-        LOG_I("BMP280 disabled by developer option");
+        LOG_I("BMP280 disabled");
     } else {
         beginBarometer();
     }
@@ -184,7 +184,7 @@ void TTSensorTask::beginBarometer() {
 
 bool TTSensorTask::barometerDisabled() const {
     bool disabled = false;
-    TTInstanceOf<TTPreference>().get(PREF_DEV_BARO_OFF, disabled, false);
+    TTInstanceOf<TTPreference>().get(PREF_DEV_BARO_OFF, disabled, TT_DEV_BARO_OFF_DEFAULT);
     return disabled;
 }
 

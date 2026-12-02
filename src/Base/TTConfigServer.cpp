@@ -557,7 +557,7 @@ void TTConfigServer::_handleStatus() {
     doc["portal"] = _kind == TT_PORTAL_LAN ? "device" : "network";
     bool baroOff = false;
     bool debugOn = false;
-    pref.get(PREF_DEV_BARO_OFF, baroOff, false);
+    pref.get(PREF_DEV_BARO_OFF, baroOff, TT_DEV_BARO_OFF_DEFAULT);
     pref.get(PREF_DEV_DEBUG, debugOn, false);
     const bool shotOn = TTInstanceOf<TTScreenshotDisplay>().shotsEnabled();
     doc["dev_shot"] = shotOn;

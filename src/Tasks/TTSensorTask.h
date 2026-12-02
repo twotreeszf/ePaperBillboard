@@ -9,6 +9,7 @@
 #define TT_SENSOR_I2C_SDA   23
 #define TT_SENSOR_I2C_SCL   22
 #define PREF_DEV_BARO_OFF   "dev_baro_off"
+#define TT_DEV_BARO_OFF_DEFAULT  true
 #define TT_SENSOR_UPDATE_INTERVAL  60
 #define TT_BATTERY_ADC_PIN          33
 #define TT_BATTERY_CHARGE_PIN       26
